@@ -37,9 +37,9 @@ MODEL_NAME = "gpt-5-mini"
 REASONING_EFFORT = "low"
 
 INITIAL_ASSISTANT_MESSAGE = (
-    "Hello, I’m glad you’re here. To get started, could you briefly share your caregiving situation with me? "
-    "For example, you might tell me who you’re caring for, your relationship to them, and what behavior or "
-    "situation has been especially challenging recently."
+    "Hello, I’m here to guide you through the ABC problem-solving process by asking you questions along the way. Together, we’ll explore your caregiving challenge and help you come up with your own ideas for what might work best for you and the person you’re caring for.
+
+To get started, could you briefly share your caregiving situation with me? For example, you might tell me who you’re caring for, your relationship to them, and what behavior or situation has been especially challenging recently."
 )
 
 EVAL_ITEMS = [
